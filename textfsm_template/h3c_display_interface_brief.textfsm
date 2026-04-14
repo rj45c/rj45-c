@@ -1,0 +1,9 @@
+Value interface (\S+)
+Value status (\w+)
+Value speed (\S+)
+Value mode (\S+)
+Value flag (\w+)
+Value vlan (\d+)
+
+Start
+  ^${interface}\s+${status}\s+${speed}\s+${mode}\s+${flag}\s+${vlan} -> Record

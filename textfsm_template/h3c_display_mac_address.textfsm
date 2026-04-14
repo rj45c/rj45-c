@@ -1,0 +1,8 @@
+Value mac (\w{4}-\w{4}-\w{4})
+Value vlan (\d+)
+Value state (\w+)
+Value port (\S+)
+Value aging (\w+)
+
+Start
+  ^${mac}\s+${vlan}\s+${state}\s+${port}\s+${aging} -> Record
